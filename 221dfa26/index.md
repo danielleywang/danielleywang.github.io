@@ -66,4 +66,8 @@ Problem sets will be posted on [Gradescope](https://www.gradescope.com/courses/1
 - Nov 4: Midterm review
 - Nov 9: 4.4 Kernel and image, Lagrange Interpolation (Theorem 3.6.4), 5.1
 - Nov 11: [Definition of determinant using wedge products](wedge.pdf)
-- Nov 16: 5.1, 5.2
+- Nov 16: 5.2, 6.1
+- Nov 18: 6.1, 6.2
+- Nov 23: Linear algebra over F_2
+- Nov 30: 6.4
+- Dec 2: 7.1
