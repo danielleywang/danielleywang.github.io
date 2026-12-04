@@ -33,7 +33,8 @@ Problem sets will be posted on [Gradescope](https://www.gradescope.com/courses/1
 - Midterm 2: Friday, November 6
   - Sections 2.4-4.2
   - [Review problems for Midterm 2](review2.pdf)
-- Final: Sunday, December 13
+- Final: **Sunday, December 13, 9am-12pm, Physics 259** (the lecture classroom, not the discussion classroom)
+  - [Topics and review for Final Exam](review3.pdf)
 
 ## Schedule
 
@@ -66,8 +67,10 @@ Problem sets will be posted on [Gradescope](https://www.gradescope.com/courses/1
 - Nov 4: Midterm review
 - Nov 9: 4.4 Kernel and image, Lagrange Interpolation (Theorem 3.6.4), 5.1
 - Nov 11: [Definition of determinant using wedge products](wedge.pdf)
+- Nov 13: [Quiz 8](quiz8.pdf)
 - Nov 16: 5.2, 6.1
 - Nov 18: 6.1, 6.2
+- Nov 20: [Quiz 9](quiz9.pdf)
 - Nov 23: Linear algebra over F_2
 - Nov 30: 6.4
 - Dec 2: 7.1
