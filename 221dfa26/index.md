@@ -33,7 +33,7 @@ Problem sets will be posted on [Gradescope](https://www.gradescope.com/courses/1
 - Midterm 2: Friday, November 6
   - Sections 2.4-4.2
   - [Review problems for Midterm 2](review2.pdf)
-- Final: **Sunday, December 13, 9am-12pm, Physics 259** (the lecture classroom, not the discussion classroom)
+- Final: **Sunday, December 13, 9am-12pm, Physics 259**
   - [Topics and review for Final Exam](review3.pdf)
 
 ## Schedule
