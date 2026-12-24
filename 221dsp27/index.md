@@ -1,7 +1,7 @@
 # Math 221D (Spring 2027)
 
-- Lectures: MW 8:30am-9:45am, Physics
-- Discussion section: F 8:30am-9:45am, Physics 
+- Lectures: MW 8:30am-9:45am, Physics 235
+- Discussion section: F 8:30am-9:45am, Physics 235
 - Office hours
   - Danielle's OH: TBA, Physics 274E
   - TA's OH: TBA
