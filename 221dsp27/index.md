@@ -6,7 +6,7 @@
   - Danielle's OH: TBA, Physics 274E
   - TA's OH: TBA
   - Math helproom for 221: TBA
-- Textbook: [https://blah.evanchen.cc/](https://blah.evanchen.cc/)
+- Textbook: [https://blah.evanchen.cc/](https://blah.evanchen.cc/){:target="_blank"}
 - Email: `danielle.wang@duke.edu`
 - Gradescope
 
