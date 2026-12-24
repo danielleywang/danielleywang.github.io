@@ -1,1 +1,23 @@
+# Math 221D (Spring 2027)
 
+- Lectures: MW 8:30am-9:45am, Physics
+- Discussion section: F 8:30am-9:45am, Physics 
+- Office hours
+  - Danielle's OH: TBA, Physics 274E
+  - TA's OH: TBA
+  - Math helproom for 221: TBA
+- Textbook: [blah.evanchen.cc](blah.evanchen.cc)
+- Email: `danielle.wang@duke.edu`
+- Gradescope
+
+## Syllabus
+
+## Homework
+
+## Exam information
+
+- Midterm 1: 
+- Midterm 2: 
+- Final: 
+
+## Schedule
