@@ -16,9 +16,10 @@
 
 ## Exam information
 
-- Midterm 1: 
-- Midterm 2: 
-- Final: 
+- Midterm 1:
+- Midterm 2:
+- Final:
 
 ## Schedule
-https://www.youtube.com/watch?v=fwJHNw9jU_U
+
+<a href="https://www.youtube.com/watch?v=fwJHNw9jU_U" target="_blank" rel="noopener noreferrer">Link to schedule</a>
