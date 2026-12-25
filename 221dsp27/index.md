@@ -7,7 +7,6 @@
   - TA's OH: TBA
   - Math helproom for 221: TBA
 - Textbook: <a href="https://blah.evanchen.cc/" target="_blank" rel="noopener noreferrer">https://blah.evanchen.cc/</a>
-
 - Email: `danielle.wang@duke.edu`
 - Gradescope
 
@@ -23,4 +22,4 @@
 
 ## Schedule
 
-<a href="https://www.youtube.com/watch?v=fwJHNw9jU_U" target="_blank" rel="noopener noreferrer">Link to schedule</a>
+<a href="https://www.youtube.com/watch?v=ss8LtGKxCx8" target="_blank" rel="noopener noreferrer">Link to schedule</a>
